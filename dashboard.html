@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dashboard Admin - Sambal Shamila</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <h1>SAMBAL SHAMILA</h1>
+            <p>Online Shop Sambal Shamila</p>
+        </div>
+        <nav class="nav"><a href="dashboard.html" class="active"><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M3 11l9-8 9 8v10a1 1 0 01-1 1h-5v-7H9v7H4a1 1 0 01-1-1z" />
+                </svg>Dashboard</a><a href="produk.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M6 2h12l2 5v14a1 1 0 01-1 1H5a1 1 0 01-1-1V7zM4 7h16M16 11a4 4 0 01-8 0" />
+                </svg>Data Produk</a><a href="pesanan.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.7 12.4a1 1 0 001 .6h9.5a1 1 0 001-.8L21 8H6" />
+                </svg>Kelola Pesanan</a><a href="laporan.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M5 21V10M12 21V4M19 21v-8" />
+                </svg>Laporan Penjualan</a><a href="ulasan.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z" />
+                </svg>Ulasan</a><a href="profil.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 21a8 8 0 0116 0" />
+                </svg>Profil</a></nav>
+        <div class="logout"><a href="index.html"><svg class="i" viewBox="0 0 24 24" style="width:20px;height:20px">
+                    <path d="M9 21H5a1 1 0 01-1-1V4a1 1 0 011-1h4M16 17l5-5-5-5M21 12H9" />
+                </svg>Keluar</a></div>
+    </aside>
+    <div class="main">
+        <header class="topbar">
+            <h2>Dashboard Admin</h2>
+            <div class="top-right"><label class="top-search" style="margin:0"><svg class="i" viewBox="0 0 24 24"
+                        style="width:18px;height:18px">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="M21 21l-4.3-4.3" />
+                    </svg><input placeholder="Cari sesuatu di sini..."></label>
+                <a class="me" href="profil.html"><img src="assets/admin.jpg" alt="Admin"><span>Admin Sambal
+                        Shamila</span></a>
+            </div>
+        </header>
+        <main class="content">
+            <div class="stats c4">
+                <div class="card stat">
+                    <div class="lbl">Total Produk</div>
+                    <div class="val">48 Produk</div>
+                    <div class="sub">+3 baru minggu ini</div>
+                </div>
+                <div class="card stat">
+                    <div class="lbl">Total Pesanan</div>
+                    <div class="val">1,240 Pesanan</div>
+                    <div class="sub">12 pending hari ini</div>
+                </div>
+                <div class="card stat">
+                    <div class="lbl">Total Penjualan</div>
+                    <div class="val">Rp 32.500.000</div>
+                    <div class="sub">+14.2% dari bulan lalu</div>
+                </div>
+                <div class="card stat">
+                    <div class="lbl">Total Ulasan</div>
+                    <div class="val">420 Ulasan</div>
+                    <div class="sub">Rata-rata rating 4.8</div>
+                </div>
+            </div>
+            <div class="charts">
+                <div class="card pad">
+                    <h3>Grafik Penjualan Mingguan</h3>
+                    <div class="bars" style="margin-top:20px" data-values="35,75,45,95,100,115,115" data-hi="1"></div>
+                    <div class="labels">
+                        <span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span>
+                    </div>
+                </div>
+                <div class="card pad">
+                    <h3>Daftar Pesanan Terbaru</h3>
+                    <div class="orders"><a class="order" href="pesanan-detail.html">
+                            <div>ORD-9281 - Budi Santoso<span class="p">Sambal Bawang x2</span></div><span
+                                class="badge b-proses">Diproses</span>
+                        </a><a class="order" href="pesanan-detail.html">
+                            <div>ORD-9282 - Siti Rahma<span class="p">Sambal Matah x1, Sambal Ijo x1</span></div><span
+                                class="badge b-wait">Menunggu Pembayaran</span>
+                        </a><a class="order" href="pesanan-detail.html">
+                            <div>ORD-9283 - Andi Wijaya<span class="p">Sambal Terasi x3</span></div><span
+                                class="badge b-kirim">Dikirim</span>
+                        </a></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

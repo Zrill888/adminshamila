@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kelola Ulasan - Sambal Shamila</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <h1>SAMBAL SHAMILA</h1>
+            <p>Online Shop Shamila</p>
+        </div>
+        <nav class="nav"><a href="dashboard.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M3 11l9-8 9 8v10a1 1 0 01-1 1h-5v-7H9v7H4a1 1 0 01-1-1z" />
+                </svg>Dashboard</a><a href="produk.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M6 2h12l2 5v14a1 1 0 01-1 1H5a1 1 0 01-1-1V7zM4 7h16M16 11a4 4 0 01-8 0" />
+                </svg>Data Produk</a><a href="pesanan.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="18" cy="20" r="1.5" />
+                    <path d="M2 3h3l2.7 12.4a1 1 0 001 .6h9.5a1 1 0 001-.8L21 8H6" />
+                </svg>Kelola Pesanan</a><a href="laporan.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M5 21V10M12 21V4M19 21v-8" />
+                </svg>Laporan Penjualan</a><a href="ulasan.html" class="active"><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z" />
+                </svg>Ulasan</a><a href="profil.html" class=""><svg class="i" viewBox="0 0 24 24"
+                    style="width:20px;height:20px">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 21a8 8 0 0116 0" />
+                </svg>Profil</a></nav>
+        <div class="logout"><a href="index.html"><svg class="i" viewBox="0 0 24 24" style="width:20px;height:20px">
+                    <path d="M9 21H5a1 1 0 01-1-1V4a1 1 0 011-1h4M16 17l5-5-5-5M21 12H9" />
+                </svg>Keluar</a></div>
+    </aside>
+    <div class="main">
+        <header class="topbar">
+            <h2>Kelola Ulasan</h2>
+            <div class="top-right"><label class="top-search" style="margin:0"><svg class="i" viewBox="0 0 24 24"
+                        style="width:18px;height:18px">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="M21 21l-4.3-4.3" />
+                    </svg><input placeholder="Cari sesuatu di sini..."></label>
+                <a class="me" href="profil.html"><img src="assets/admin.jpg" alt="Admin"><span>Admin Sambal
+                        Shamila</span></a>
+            </div>
+        </header>
+        <main class="content">
+            <div class="stats c3">
+                <div class="card stat">
+                    <div class="lbl">Total Ulasan<span class="ico"><svg class="i" viewBox="0 0 24 24"
+                                style="width:18px;height:18px">
+                                <path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z" />
+                            </svg></span></div>
+                    <div class="val">148</div>
+                    <div class="sub">dari bulan ini</div>
+                </div>
+                <div class="card stat">
+                    <div class="lbl">Rata-rata Rating<span class="ico"><svg class="i" viewBox="0 0 24 24"
+                                style="width:18px;height:18px">
+                                <path d="M12 2l3 7 7 .6-5.3 4.8 1.6 7.1L12 17.8 5.7 21.5l1.6-7.1L2 9.6 9 9z" />
+                            </svg></span></div>
+                    <div class="val">4.8 / 5</div>
+                    <div class="sub">konsisten positif</div>
+                </div>
+                <div class="card stat">
+                    <div class="lbl">Ulasan Baru<span class="ico"><svg class="i" viewBox="0 0 24 24"
+                                style="width:18px;height:18px">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6v6l4 2" />
+                            </svg></span></div>
+                    <div class="val">2</div>
+                    <div class="sub">dalam 24 jam terakhir</div>
+                </div>
+            </div>
+            <div class="toolbar filters"><select id="filter2" class="select">
+                    <option value="">Status: Semua Status</option>
+                </select><select id="filter" class="select">
+                    <option value="">Rating: Semua Rating</option>
+                    <option value="5">Rating: 5</option>
+                    <option value="4">Rating: 4</option>
+                </select><span class="btn" style="height:38px;font-size:13px"><svg class="i" viewBox="0 0 24 24"
+                        style="width:16px;height:16px">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <path d="M16 2v4M8 2v4M3 10h18" />
+                    </svg>1 Sep 2026 - 30 Sep 2026</span></div>
+            <div class="card tcard">
+                <table id="tabel">
+                    <thead>
+                        <tr>
+                            <th>PELANGGAN</th>
+                            <th>PRODUK</th>
+                            <th>RATING</th>
+                            <th>ULASAN</th>
+                            <th>TANGGAL</th>
+                            <th>STATUS</th>
+                            <th class="r">AKSI</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-f="5">
+                            <td>
+                                <div class="who"><img class="avatar" style="width:40px;height:40px"
+                                        src="assets/user1.jpg" alt="">Zrilll</div>
+                            </td>
+                            <td><b style="font-weight:600">Sambal Cumi, 150 gr</b></td>
+                            <td><span class="stars">★★★★★</span></td>
+                            <td>Emmm sambal cuminya enakk bangetttt bikin nagih</td>
+                            <td>26 Sep 2026</td>
+                            <td><span class="badge b-green">Dipublikasi</span></td>
+                            <td>
+                                <div class="act"><button class="ib" data-aksi="Detail ulasan"><svg class="i"
+                                            viewBox="0 0 24 24" style="width:15px;height:15px">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z" />
+                                            <circle cx="12" cy="12" r="3" />
+                                        </svg></button><button class="ib rep" data-aksi="Balas ulasan"><svg class="i"
+                                            viewBox="0 0 24 24" style="width:15px;height:15px">
+                                            <path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z" />
+                                        </svg></button><button class="ib" data-hapus><svg class="i" viewBox="0 0 24 24"
+                                            style="width:15px;height:15px">
+                                            <path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14" />
+                                        </svg></button></div>
+                            </td>
+                        </tr>
+                        <tr data-f="4">
+                            <td>
+                                <div class="who"><img class="avatar" style="width:40px;height:40px"
+                                        src="assets/user2.jpg" alt="">Rafa Sulfat</div>
+                            </td>
+                            <td><b style="font-weight:600">Sambal Ijo, 250 gr</b></td>
+                            <td><span class="stars">★★★★☆</span></td>
+                            <td>Pedasnya nampoll, ga bikin sakit perut</td>
+                            <td>11 Sep 2026</td>
+                            <td><span class="badge b-green">Dipublikasi</span></td>
+                            <td>
+                                <div class="act"><button class="ib" data-aksi="Detail ulasan"><svg class="i"
+                                            viewBox="0 0 24 24" style="width:15px;height:15px">
+                                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z" />
+                                            <circle cx="12" cy="12" r="3" />
+                                        </svg></button><button class="ib rep" data-aksi="Balas ulasan"><svg class="i"
+                                            viewBox="0 0 24 24" style="width:15px;height:15px">
+                                            <path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z" />
+                                        </svg></button><button class="ib" data-hapus><svg class="i" viewBox="0 0 24 24"
+                                            style="width:15px;height:15px">
+                                            <path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14" />
+                                        </svg></button></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="empty">Ulasan tidak ditemukan</div>
+                <div class="pager"><span>Menampilkan <b>1 - 2</b> dari <b>148</b> ulasan</span>
+                    <div class="pages"><button>&lsaquo; Sebelumnya</button><button
+                            class="on">1</button><button>2</button><button>3</button><button>Berikutnya
+                            &rsaquo;</button></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
